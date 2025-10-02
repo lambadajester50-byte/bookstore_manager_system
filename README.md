@@ -1,0 +1,2 @@
+# bookstore_manager_system
+基于node.js以及typescript编写的数据库课程设计
