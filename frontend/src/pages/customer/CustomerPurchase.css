@@ -1,0 +1,43 @@
+/* CustomerPurchase.css */
+
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.add-to-cart-btn:hover {
+  transform: scale(1.05);
+  transition: transform 0.2s ease;
+}
+
+/* Make the pagination more prominent */
+.ant-pagination-item-active {
+  border-color: #1890ff;
+  font-weight: bold;
+}
+
+/* Improve the shopping cart appearance */
+.cart-item-enter {
+  opacity: 0;
+  transform: translateX(30px);
+}
+
+.cart-item-enter-active {
+  opacity: 1;
+  transform: translateX(0);
+  transition: opacity 300ms, transform 300ms;
+}
+
+.cart-item-exit {
+  opacity: 1;
+}
+
+.cart-item-exit-active {
+  opacity: 0;
+  transform: translateX(-30px);
+  transition: opacity 300ms, transform 300ms;
+}

@@ -1,0 +1,92 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.2 Chrome/134.0.6998.178 Electron/35.1.2 Safari/537.36" version="26.2.2">
+  <diagram id="dfd_level_2_sales" name="2层DFD - 销售处理">
+    <mxGraphModel dx="1100" dy="815" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1150" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="entity-operator" value="操作员" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="40" y="40" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="entity-member" value="会员" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="40" y="180" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="entity-customer" value="顾客" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="40" y="335" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="proc-validate" value="1.1 验证订单" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="290" y="30" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="proc-receipt" value="1.2 生成收据" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="250" y="265" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="proc-update" value="1.3 更新数据" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="410" y="265" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-op-validate" value="销售订单" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;" parent="1" source="entity-operator" target="proc-validate" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-mem-validate" value="购买订单" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;" parent="1" source="entity-member" target="proc-validate" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-cust-validate" value="购买请求" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;" parent="1" source="entity-customer" target="proc-validate" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-books-validate" value="图书信息" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;" parent="1" target="proc-validate" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="637" y="64.13544668587895" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-inv-validate" value="库存" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;" parent="1" target="proc-validate" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="637" y="171.657060518732" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-validate-receipt" value="有效订单" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;" parent="1" source="proc-validate" target="proc-receipt" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-validate-update" value="有效订单" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;" parent="1" source="proc-validate" target="proc-update" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-receipt-op" value="销售收据" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;" parent="1" source="proc-receipt" target="entity-operator" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-receipt-mem" value="销售收据" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;" parent="1" source="proc-receipt" target="entity-member" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-receipt-cust" value="销售收据" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;" parent="1" source="proc-receipt" target="entity-customer" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-receipt-mem-details" value="订单详情" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;" parent="1" source="proc-receipt" target="entity-member" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-update-orders" value="订单" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;" parent="1" source="proc-update" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="637" y="295" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-update-inv" value="库存更新" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;" parent="1" source="proc-update" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="640.25" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-update-mem" value="积分/余额更新" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;" parent="1" source="proc-update" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="647.6521739130435" y="385" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aoqLOnzlg1-BwmsHslj7-1" value="会员信息数据库" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="650" y="360" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="aoqLOnzlg1-BwmsHslj7-2" value="订单信息数据库" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="637" y="265" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="aoqLOnzlg1-BwmsHslj7-4" value="库存信息数据库" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="640" y="170" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="aoqLOnzlg1-BwmsHslj7-5" value="图书信息数据库" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="637" y="35" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

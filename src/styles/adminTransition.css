@@ -1,0 +1,366 @@
+/* 管理员界面过渡动画效果 - 参考顾客端风格 */
+
+/* 销售创建页面完全禁用所有动画效果 */
+.sales-create-page .admin-page-transition-enter,
+.sales-create-page .admin-page-transition-enter-active,
+.sales-create-page .admin-page-transition-exit,
+.sales-create-page .admin-page-transition-exit-active,
+.sales-create-page .admin-card-enter,
+.sales-create-page .admin-content-enter,
+.sales-create-page .admin-content-enter-active,
+.sales-create-page .admin-content-exit,
+.sales-create-page .admin-content-exit-active,
+.sales-create-page .admin-table tbody tr,
+.sales-create-page .admin-table-row-enter,
+.sales-create-page .admin-loading-enter,
+.sales-create-page .admin-loading-enter-active,
+.sales-create-page .admin-loading-exit,
+.sales-create-page .admin-loading-exit-active,
+.sales-create-page .admin-modal-enter,
+.sales-create-page .admin-modal-enter-active,
+.sales-create-page .admin-modal-exit,
+.sales-create-page .admin-modal-exit-active,
+.sales-create-page .admin-flex-layout > * {
+  animation: none !important;
+  transition: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+  filter: none !important;
+  animation-delay: 0s !important;
+}
+
+/* 页面切换淡入淡出效果 - 参考顾客端 */
+.admin-page-transition-enter {
+  opacity: 0;
+}
+
+.admin-page-transition-enter-active {
+  opacity: 1;
+  transition: opacity 300ms cubic-bezier(0.645, 0.045, 0.355, 1) !important;
+}
+
+.admin-page-transition-exit {
+  opacity: 1;
+}
+
+.admin-page-transition-exit-active {
+  opacity: 0;
+  transition: opacity 300ms cubic-bezier(0.645, 0.045, 0.355, 1) !important;
+}
+
+/* 内容区域过渡效果 - 参考顾客端 */
+.admin-content {
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1) !important;
+  transform-origin: center center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-radius: 8px !important;
+  overflow: hidden;
+}
+
+.admin-content:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.admin-content-enter {
+  opacity: 0;
+}
+
+.admin-content-enter-active {
+  opacity: 1;
+  transition: opacity 300ms cubic-bezier(0.645, 0.045, 0.355, 1) !important;
+}
+
+.admin-content-exit {
+  opacity: 1;
+}
+
+.admin-content-exit-active {
+  opacity: 0;
+  transition: opacity 300ms cubic-bezier(0.645, 0.045, 0.355, 1) !important;
+}
+
+/* 卡片平滑进入动画 - 参考顾客端 */
+.admin-card-enter {
+  animation: adminCardEnter 300ms forwards cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+@keyframes adminCardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 表格行动画 - 参考顾客端 */
+.admin-table-row-enter {
+  animation: adminTableRowEnter 300ms forwards cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+@keyframes adminTableRowEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 为表格行添加级联动画延迟 - 更自然的效果 */
+.admin-table tbody tr:nth-child(1) { animation-delay: 0ms; }
+.admin-table tbody tr:nth-child(2) { animation-delay: 50ms; }
+.admin-table tbody tr:nth-child(3) { animation-delay: 100ms; }
+.admin-table tbody tr:nth-child(4) { animation-delay: 150ms; }
+.admin-table tbody tr:nth-child(5) { animation-delay: 200ms; }
+.admin-table tbody tr:nth-child(6) { animation-delay: 250ms; }
+.admin-table tbody tr:nth-child(7) { animation-delay: 300ms; }
+.admin-table tbody tr:nth-child(8) { animation-delay: 350ms; }
+.admin-table tbody tr:nth-child(9) { animation-delay: 400ms; }
+.admin-table tbody tr:nth-child(10) { animation-delay: 450ms; }
+
+/* 加载效果 - 简洁版 */
+.admin-loading {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4ecfb 100%);
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(24, 144, 255, 0.15);
+  transition: box-shadow 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.admin-loading::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, 
+    rgba(255, 255, 255, 0),
+    rgba(255, 255, 255, 0.3),
+    rgba(255, 255, 255, 0));
+  animation: loading-shine 1.5s infinite cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+@keyframes loading-shine {
+  to {
+    left: 150%;
+  }
+}
+
+/* 页面加载过渡 - 参考顾客端 */
+.admin-loading-enter {
+  opacity: 0;
+}
+
+.admin-loading-enter-active {
+  opacity: 1;
+  transition: opacity 300ms cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.admin-loading-exit {
+  opacity: 1;
+}
+
+.admin-loading-exit-active {
+  opacity: 0;
+  transition: opacity 300ms cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+/* 菜单项悬停动画 - 参考顾客端 */
+.admin-menu .ant-menu-item {
+  position: relative;
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1) !important;
+  overflow: hidden;
+}
+
+.admin-menu .ant-menu-item:hover,
+.admin-menu .ant-menu-item-selected {
+  color: #1890ff !important;
+  background-color: rgba(24, 144, 255, 0.05) !important;
+}
+
+/* 添加底部指示条动画 - 参考顾客端 */
+.admin-menu .ant-menu-item::after {
+  position: absolute;
+  content: '';
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 50%;
+  background-color: #1890ff;
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1) !important;
+}
+
+.admin-menu .ant-menu-item:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+.admin-menu .ant-menu-item-selected::after {
+  width: 100%;
+  left: 0;
+}
+
+/* 点击涟漪效果 - 参考顾客端 */
+.admin-menu .ant-menu-item::before {
+  content: '';
+  position: absolute;
+  display: block;
+  border-radius: 50%;
+  width: 0;
+  height: 0;
+  top: 50%;
+  left: 50%;
+  background: rgba(24, 144, 255, 0.15);
+  transform: translate(-50%, -50%);
+  opacity: 1;
+  transition: width 0.5s ease-out, height 0.5s ease-out, opacity 0.5s ease-out;
+}
+
+.admin-menu .ant-menu-item:active::before {
+  width: 200px;
+  height: 200px;
+  opacity: 0;
+  transition: all 0.5s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+/* 菜单图标过渡效果 - 参考顾客端 */
+.admin-menu .ant-menu-item .anticon {
+  transition: transform 0.3s cubic-bezier(0.645, 0.045, 0.355, 1) !important;
+  margin-right: 8px;
+}
+
+.admin-menu .ant-menu-item:hover .anticon {
+  transform: scale(1.2);
+}
+
+/* 菜单项文字过渡效果 - 参考顾客端 */
+.admin-menu .ant-menu-title-content {
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1) !important;
+  display: inline-block;
+}
+
+.admin-menu .ant-menu-item:hover .ant-menu-title-content {
+  transform: translateX(4px);
+}
+
+/* 弹窗动画效果 - 参考顾客端 */
+.admin-modal-enter {
+  opacity: 0;
+  transform: scale(0.9);
+}
+
+.admin-modal-enter-active {
+  opacity: 1;
+  transform: scale(1);
+  transition: opacity 300ms cubic-bezier(0.645, 0.045, 0.355, 1), 
+              transform 300ms cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.admin-modal-exit {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.admin-modal-exit-active {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 300ms cubic-bezier(0.645, 0.045, 0.355, 1), 
+              transform 300ms cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+/* 统计卡片动画 - 柔和效果 */
+.admin-statistic-card {
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+  overflow: hidden;
+  transform-origin: center;
+}
+
+.admin-statistic-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+}
+
+.admin-statistic-card .ant-statistic-content-value {
+  background: linear-gradient(120deg, #1890ff, #36cfc9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  position: relative;
+  display: inline-block;
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.admin-statistic-card:hover .ant-statistic-content-value {
+  transform: scale(1.05);
+}
+
+/* 弹性布局进入动画 - 参考顾客端 */
+@keyframes admin-flex-layout-enter {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.admin-flex-layout > * {
+  animation: admin-flex-layout-enter 0.3s forwards cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+/* 弹性布局项目动画延迟 */
+.admin-flex-layout > *:nth-child(1) { animation-delay: 0ms; }
+.admin-flex-layout > *:nth-child(2) { animation-delay: 50ms; }
+.admin-flex-layout > *:nth-child(3) { animation-delay: 100ms; }
+.admin-flex-layout > *:nth-child(4) { animation-delay: 150ms; }
+.admin-flex-layout > *:nth-child(5) { animation-delay: 200ms; }
+.admin-flex-layout > *:nth-child(6) { animation-delay: 250ms; }
+
+/* 头部导航条渐变效果 - 参考顾客端 */
+.admin-header {
+  background: linear-gradient(to right, #ffffff, #f0f5ff, #ffffff);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.admin-header:hover {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* 图表动画效果 - 柔和渐入 */
+.admin-chart {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: admin-chart-enter 0.5s forwards cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+@keyframes admin-chart-enter {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 文本渐变效果 - 参考顾客端 */
+.gradient-text {
+  background: linear-gradient(90deg, #1890ff, #0050b3);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.gradient-text:hover {
+  background: linear-gradient(90deg, #0050b3, #1890ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+} 

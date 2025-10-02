@@ -1,0 +1,203 @@
+.side-menu-container {
+    background-image: linear-gradient(to bottom, #f0f7ff, #e6f0fa);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 1px 0 5px rgba(0,0,0,0.08);
+}
+
+.side-menu-header {
+    padding: 24px 16px 16px;
+    text-align: center;
+    background-image: linear-gradient(120deg, #67b9ff, #a389fa);
+    color: white;
+    margin-bottom: 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.side-menu-logo {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+.side-menu-slogan {
+    font-size: 12px;
+    opacity: 0.9;
+    margin-bottom: 12px;
+}
+
+.side-menu-avatar {
+    background-color: #ffffff !important;
+    color: #7c5cbf !important;
+    font-size: 32px !important;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.side-menu-user {
+    font-size: 13px;
+    opacity: 0.9;
+    margin-top: 8px;
+}
+
+/* 侧边栏底部版权信息 */
+.side-menu-footer {
+    padding: 16px 8px;
+    text-align: center;
+    color: rgba(0, 0, 0, 0.5);
+    font-size: 12px;
+    border-top: 1px solid rgba(0, 0, 0, 0.07);
+    margin-top: auto;
+}
+
+.side-menu-footer span {
+    display: block;
+    line-height: 1.5;
+}
+
+/* 覆盖Ant Design Menu深色主题，改为亮色主题 */
+.custom-side-menu.ant-menu.ant-menu-dark {
+    background: transparent !important;
+    color: #333 !important;
+}
+
+.custom-side-menu.ant-menu {
+    background: transparent !important;
+    color: #333 !important;
+}
+
+.custom-side-menu.ant-menu .ant-menu-item-selected {
+    background-color: rgba(24, 144, 255, 0.15) !important;
+    color: #1890ff !important;
+    border-radius: 4px;
+    margin: 4px 8px;
+    width: calc(100% - 16px) !important;
+}
+
+.custom-side-menu.ant-menu .ant-menu-item {
+    border-radius: 4px;
+    margin: 4px 8px;
+    width: calc(100% - 16px) !important;
+    color: #333 !important;
+}
+
+.custom-side-menu.ant-menu .ant-menu-item:hover {
+    background-color: rgba(24, 144, 255, 0.08) !important;
+    color: #1890ff !important;
+}
+
+.custom-side-menu.ant-menu .ant-menu-submenu-title {
+    border-radius: 4px;
+    margin: 4px 8px;
+    width: calc(100% - 16px) !important;
+    color: #333 !important;
+}
+
+.custom-side-menu.ant-menu .ant-menu-submenu-title:hover {
+    background-color: rgba(24, 144, 255, 0.08) !important;
+    color: #1890ff !important;
+}
+
+.custom-side-menu .ant-menu-item-icon {
+    color: #666 !important;
+}
+
+.custom-side-menu .ant-menu-submenu-selected > .ant-menu-submenu-title .ant-menu-item-icon {
+    color: #1890ff !important;
+}
+
+.custom-side-menu .ant-menu-item-selected .ant-menu-item-icon {
+    color: #1890ff !important;
+}
+
+.custom-side-menu .ant-menu-title-content {
+    color: #444 !important;
+}
+
+.custom-side-menu .ant-menu-item-selected .ant-menu-title-content {
+    color: #1890ff !important;
+}
+
+.custom-side-menu .ant-menu-submenu-selected > .ant-menu-submenu-title .ant-menu-title-content {
+    color: #1890ff !important;
+}
+
+/* 自定义滚动条 */
+.side-menu-container::-webkit-scrollbar {
+    width: 6px;
+}
+
+.side-menu-container::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.03);
+}
+
+.side-menu-container::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.15);
+    border-radius: 3px;
+}
+
+.side-menu-container::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 0, 0, 0.25);
+}
+
+/* 书籍销售菜单项高亮样式 */
+.sale-create-menu-item {
+    margin-top: 4px !important;
+    margin-bottom: 4px !important;
+    background: rgba(24, 144, 255, 0.1) !important;
+    border-left: none !important;
+}
+
+.sale-create-menu-item:not(.ant-menu-item-selected):hover {
+    background: rgba(24, 144, 255, 0.2) !important;
+}
+
+.sale-create-menu-item .ant-menu-title-content {
+    font-weight: bold;
+    color: #1890ff !important;
+}
+
+.highlight-menu-item {
+    position: relative;
+    padding-right: 16px;
+}
+
+.highlight-menu-item::after {
+    content: '•';
+    color: #52c41a;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 0.5;
+        transform: translateY(-50%) scale(1);
+    }
+    50% {
+        opacity: 1;
+        transform: translateY(-50%) scale(1.2);
+    }
+    100% {
+        opacity: 0.5;
+        transform: translateY(-50%) scale(1);
+    }
+}
+
+.side-menu-links {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin: 5px 0;
+}
+
+.side-menu-links a:hover {
+    color: #1890ff !important;
+    text-decoration: underline;
+} 

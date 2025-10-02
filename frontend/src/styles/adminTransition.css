@@ -1,0 +1,768 @@
+/* 管理员界面过渡动画效果 */
+
+/* 页面切换过渡动画 */
+.admin-page-transition-enter {
+  opacity: 0;
+  transform: scale(0.98);
+  filter: blur(3px);
+}
+
+.admin-page-transition-enter-active {
+  opacity: 1;
+  transform: scale(1);
+  filter: blur(0);
+  transition: opacity 0.4s cubic-bezier(0.645, 0.045, 0.355, 1),
+              transform 0.4s cubic-bezier(0.645, 0.045, 0.355, 1),
+              filter 0.4s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.admin-page-transition-exit {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.admin-page-transition-exit-active {
+  opacity: 0;
+  transform: scale(1.02);
+  transition: opacity 0.3s cubic-bezier(0.645, 0.045, 0.355, 1),
+              transform 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+/* 标题动画效果 */
+.animated-title {
+  position: relative;
+}
+
+.title-glow {
+  animation: glow 1.5s ease-in-out;
+}
+
+@keyframes glow {
+  0%, 100% {
+    text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+  }
+  50% {
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.8),
+                 0 0 30px rgba(24, 144, 255, 0.6);
+  }
+}
+
+/* 添加新的颜色变化动画 */
+.title-color-change {
+  animation: color-change 2s ease-in-out;
+}
+
+@keyframes color-change {
+  0%, 100% {
+    background: linear-gradient(45deg, #ffffff, #a0cfff, #ffffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent; 
+  }
+  30% {
+    background: linear-gradient(45deg, #ffda79, #ff9a76, #ffda79);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  60% {
+    background: linear-gradient(45deg, #a3f7bf, #29a19c, #a3f7bf);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+/* 彩虹色文本动画 */
+.title-rainbow {
+  background: linear-gradient(
+    to right,
+    #ff0000, #ff8000, #ffff00, #80ff00, #00ff00, #00ff80,
+    #00ffff, #0080ff, #0000ff, #8000ff, #ff00ff, #ff0080, #ff0000
+  );
+  background-size: 400% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: rainbow-text 8s linear infinite;
+}
+
+@keyframes rainbow-text {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* 添加脉冲变色文本动画 */
+.title-pulse-color {
+  animation: pulse-color 2s ease-in-out;
+}
+
+@keyframes pulse-color {
+  0%, 100% {
+    background: linear-gradient(45deg, #ffffff, #a0cfff, #ffffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transform: scale(1);
+  }
+  50% {
+    background: linear-gradient(45deg, #ffeb3b, #ff9800, #ffeb3b);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transform: scale(1.03);
+  }
+}
+
+/* 闪光动画效果 */
+@keyframes shimmer {
+  0% {
+    left: -100%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+/* 改进的标题和图标交互区域 */
+.animated-title-wrapper {
+  position: relative;
+  overflow: hidden;
+  padding: 8px;
+  margin: -8px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.animated-title-wrapper:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* 图标动画效果 */
+.icon-rotate {
+  animation: rotate-icon 1.5s ease-in-out;
+}
+
+@keyframes rotate-icon {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(90deg);
+  }
+  50% {
+    transform: rotate(180deg);
+  }
+  75% {
+    transform: rotate(270deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.icon-shake {
+  animation: shake-icon 1.5s ease-in-out;
+}
+
+@keyframes shake-icon {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  10%, 30%, 50%, 70%, 90% {
+    transform: translateX(-3px) rotate(-5deg);
+  }
+  20%, 40%, 60%, 80% {
+    transform: translateX(3px) rotate(5deg);
+  }
+}
+
+.logo-bounce {
+  animation: bounce-logo 2s infinite;
+}
+
+@keyframes bounce-logo {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
+}
+
+/* 光晕脉冲动画 */
+@keyframes pulse-glow {
+  0% {
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scale(1.1);
+  }
+  100% {
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+}
+
+/* 悬浮阴影效果 */
+.hover-shadow {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.hover-shadow:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2), 0 0 12px rgba(24, 144, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+/* 侧边栏标题区域悬停效果 */
+.side-menu-header .logo-container {
+  transition: transform 0.3s ease;
+}
+
+.side-menu-header .logo-container:hover {
+  transform: scale(1.05);
+}
+
+.side-menu-header .animated-title {
+  transition: transform 0.3s ease, text-shadow 0.3s ease;
+}
+
+.side-menu-header .animated-title:hover {
+  transform: scale(1.02);
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+}
+
+/* 交互反馈动画 */
+@keyframes click-feedback {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.95);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.click-feedback {
+  animation: click-feedback 0.3s ease;
+}
+
+/* 菜单项悬停动画 */
+.admin-menu .ant-menu-item {
+  position: relative;
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1) !important;
+  overflow: hidden;
+}
+
+.admin-menu .ant-menu-item:hover {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.admin-menu .ant-menu-item::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: rgba(24, 144, 255, 0.2);
+  transform-origin: left;
+  transition: width 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+  z-index: -1;
+}
+
+.admin-menu .ant-menu-item:hover::after {
+  width: 4px;
+}
+
+.admin-menu .ant-menu-item-selected::after {
+  width: 4px;
+  background-color: #1890ff;
+}
+
+/* 菜单图标动画 */
+.admin-menu .ant-menu-item .anticon {
+  transition: transform 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.admin-menu .ant-menu-item:hover .anticon {
+  transform: translateX(3px);
+}
+
+/* 卡片悬停动画 */
+.admin-card {
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.admin-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* 按钮悬停效果 */
+.admin-btn {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.admin-btn::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: width 0.6s ease-out, height 0.6s ease-out;
+}
+
+.admin-btn:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+/* 表格行悬停效果 */
+.admin-table .ant-table-tbody > tr {
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.admin-table .ant-table-tbody > tr:hover {
+  transform: translateX(3px);
+  background-color: rgba(24, 144, 255, 0.05) !important;
+}
+
+/* 表单项过渡效果 */
+.admin-form-item {
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.admin-form-item:focus-within {
+  transform: translateY(-2px);
+}
+
+/* 面包屑导航动画 */
+.admin-breadcrumb .ant-breadcrumb-link {
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.admin-breadcrumb .ant-breadcrumb-link:hover {
+  color: #1890ff;
+  transform: scale(1.05);
+}
+
+/* 内容区域过渡效果 */
+.admin-content {
+  transition: all 0.4s cubic-bezier(0.645, 0.045, 0.355, 1);
+  transform-origin: center;
+  will-change: opacity, transform, filter;
+}
+
+.admin-content-enter {
+  opacity: 0;
+  transform: scale(0.98);
+  filter: blur(3px);
+}
+
+.admin-content-enter-active {
+  opacity: 1;
+  transform: scale(1);
+  filter: blur(0);
+}
+
+.admin-content-exit {
+  opacity: 1;
+  transform: scale(1);
+  filter: blur(0);
+}
+
+.admin-content-exit-active {
+  opacity: 0;
+  transform: scale(1.02);
+  filter: blur(3px);
+}
+
+/* 加载效果改进 */
+.admin-loading {
+  position: relative;
+  overflow: hidden;
+}
+
+.admin-loading::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, 
+    rgba(255, 255, 255, 0),
+    rgba(255, 255, 255, 0.3),
+    rgba(255, 255, 255, 0));
+  animation: loading-shine 1.5s infinite;
+}
+
+@keyframes loading-shine {
+  to {
+    left: 150%;
+  }
+}
+
+/* 页面加载过渡 */
+.admin-loading-enter {
+  opacity: 0;
+  transform: scale(0.98);
+}
+
+.admin-loading-enter-active {
+  opacity: 1;
+  transform: scale(1);
+  transition: opacity 0.4s, transform 0.4s;
+}
+
+.admin-loading-exit {
+  opacity: 1;
+}
+
+.admin-loading-exit-active {
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+/* 弹窗动画效果 */
+.admin-modal-enter {
+  opacity: 0;
+  transform: scale(0.9);
+  filter: blur(3px);
+}
+
+.admin-modal-enter-active {
+  opacity: 1;
+  transform: scale(1);
+  filter: blur(0);
+  transition: opacity 0.3s, transform 0.3s, filter 0.3s;
+}
+
+.admin-modal-exit {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.admin-modal-exit-active {
+  opacity: 0;
+  transform: scale(0.9);
+  filter: blur(3px);
+  transition: opacity 0.3s, transform 0.3s, filter 0.3s;
+}
+
+/* 抽屉动画效果 */
+.admin-drawer-enter {
+  transform: translateX(100%);
+}
+
+.admin-drawer-enter-active {
+  transform: translateX(0);
+  transition: transform 0.3s;
+}
+
+.admin-drawer-exit {
+  transform: translateX(0);
+}
+
+.admin-drawer-exit-active {
+  transform: translateX(100%);
+  transition: transform 0.3s;
+}
+
+/* 图标悬停动画 */
+.admin-icon {
+  transition: background-color 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+  position: relative;
+  box-sizing: border-box;
+  min-width: 120px; /* 调整最小宽度 */
+  transform: none !important; /* 确保不会缩放 */
+}
+
+.admin-icon:hover {
+  color: #1890ff;
+  transform: none !important;
+}
+
+/* 菜单项样式 */
+.ant-dropdown .admin-menu-item {
+  padding: 10px 12px;
+  transition: background-color 0.3s;
+  border-radius: 4px;
+  margin: 4px 0;
+  font-size: 14px;
+  transform: none !important;
+}
+
+.ant-dropdown .admin-menu-item:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+  transform: none !important;
+}
+
+/* 下拉菜单样式 */
+.ant-dropdown {
+  min-width: 130px; /* 调整最小宽度 */
+  position: fixed;
+}
+
+.ant-dropdown-menu {
+  padding: 8px;
+  border-radius: 8px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.ant-dropdown-menu-item {
+  border-radius: 4px;
+  padding: 8px 12px;
+  transition: background-color 0.3s ease;
+  transform: none !important;
+}
+
+/* 菜单项图标样式 */
+.ant-dropdown-menu-item .anticon {
+  margin-right: 8px; /* 减小图标和文本的间距 */
+  font-size: 16px;
+  vertical-align: middle;
+  transform: none !important;
+}
+
+/* 自定义下拉菜单样式 */
+.admin-dropdown .ant-dropdown-menu {
+  padding: 8px;
+  border-radius: 8px;
+  box-shadow: 0 6px 16px -8px rgba(0,0,0,0.08), 
+              0 9px 28px 0 rgba(0,0,0,0.05), 
+              0 12px 48px 16px rgba(0,0,0,0.03);
+  min-width: 130px; /* 设置菜单最小宽度 */
+  width: auto; /* 自适应内容宽度 */
+}
+
+.admin-dropdown .ant-dropdown-menu-item {
+  padding: 8px 10px; /* 减小内边距 */
+  margin: 4px 0;
+  border-radius: 4px;
+  line-height: 1.5715;
+  transition: background-color 0.3s ease;
+  transform: none !important;
+}
+
+.admin-dropdown .ant-dropdown-menu-item:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+  transform: none !important;
+}
+
+/* 修复菜单不对齐的问题 */
+.admin-dropdown.ant-dropdown {
+  margin-top: 0 !important;
+}
+
+/* 确保菜单项内容垂直居中对齐 */
+.admin-dropdown .ant-dropdown-menu-item > span {
+  display: flex !important;
+  align-items: center !important;
+  transform: none !important;
+}
+
+/* 标签动画效果 */
+.admin-tag {
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+  overflow: hidden;
+}
+
+.admin-tag:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* 下拉菜单动画 */
+.admin-dropdown-enter {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+.admin-dropdown-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.admin-dropdown-exit {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.admin-dropdown-exit-active {
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+/* 卡片平滑进入动画 */
+.admin-card-enter {
+  animation: cardEnter 0.5s forwards;
+  transform-origin: center;
+}
+
+@keyframes cardEnter {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+    filter: blur(2px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0);
+  }
+}
+
+/* 表格行渐进式出现动画 */
+.admin-table-row-enter {
+  animation: tableRowEnter 0.4s forwards;
+}
+
+@keyframes tableRowEnter {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 为表格行添加级联动画延迟 */
+.admin-table tbody tr:nth-child(1) { animation-delay: 0.05s; }
+.admin-table tbody tr:nth-child(2) { animation-delay: 0.1s; }
+.admin-table tbody tr:nth-child(3) { animation-delay: 0.15s; }
+.admin-table tbody tr:nth-child(4) { animation-delay: 0.2s; }
+.admin-table tbody tr:nth-child(5) { animation-delay: 0.25s; }
+.admin-table tbody tr:nth-child(6) { animation-delay: 0.3s; }
+.admin-table tbody tr:nth-child(7) { animation-delay: 0.35s; }
+.admin-table tbody tr:nth-child(8) { animation-delay: 0.4s; }
+.admin-table tbody tr:nth-child(9) { animation-delay: 0.45s; }
+.admin-table tbody tr:nth-child(10) { animation-delay: 0.5s; }
+
+/* 统计卡片动画 */
+.admin-statistic-card {
+  transition: all 0.5s cubic-bezier(0.645, 0.045, 0.355, 1);
+  overflow: hidden;
+  transform-origin: center;
+}
+
+.admin-statistic-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+}
+
+.admin-statistic-card .ant-statistic-content-value {
+  background: linear-gradient(120deg, #1890ff, #36cfc9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  position: relative;
+  display: inline-block;
+  text-shadow: 0 0 15px rgba(24, 144, 255, 0.2);
+  transition: all 0.5s;
+}
+
+.admin-statistic-card:hover .ant-statistic-content-value {
+  text-shadow: 0 0 20px rgba(24, 144, 255, 0.4);
+  transform: scale(1.05);
+}
+
+/* 弹性布局进入动画 */
+@keyframes flexLayoutEnter {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.admin-flex-layout > * {
+  animation: flexLayoutEnter 0.5s forwards;
+}
+
+.admin-flex-layout > *:nth-child(1) { animation-delay: 0.05s; }
+.admin-flex-layout > *:nth-child(2) { animation-delay: 0.1s; }
+.admin-flex-layout > *:nth-child(3) { animation-delay: 0.15s; }
+.admin-flex-layout > *:nth-child(4) { animation-delay: 0.2s; }
+.admin-flex-layout > *:nth-child(5) { animation-delay: 0.25s; }
+.admin-flex-layout > *:nth-child(6) { animation-delay: 0.3s; }
+
+/* 添加自定义图标样式 */
+.custom-sale-icon {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.custom-sale-icon::before {
+  content: '';
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: rgba(24, 144, 255, 0.2);
+  z-index: -1;
+  animation: iconPulse 2s infinite;
+}
+
+@keyframes iconPulse {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(24, 144, 255, 0.4);
+  }
+  
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 6px rgba(24, 144, 255, 0);
+  }
+  
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(24, 144, 255, 0);
+  }
+}
+
+/* 简化的自定义图标样式 */
+.custom-sale-icon {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.custom-sale-icon::before {
+  content: '';
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: rgba(24, 144, 255, 0.15);
+  z-index: -1;
+} 

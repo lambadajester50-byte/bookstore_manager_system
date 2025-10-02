@@ -1,0 +1,273 @@
+import React, { useState, useEffect, useCallback } from 'react';
+                    </Button>
+                    <Button 
+                        type="link" 
+                        onClick={() => navigate(/members//transactions)}
+                        disabled={record.status === 'pending'}
+                    >
+                        ���׼�¼
+                    </Button>
+                    <Button 
+                        type="link" 
+                        onClick={() => navigate(/members//points)}
+                        disabled={record.status === 'pending'}
+                    >
+                        ���ּ�¼
+import React, { useState, useEffect, useCallback } from 'react';
+import {
+    Table,
+    Button,
+    Input,
+    Select,
+    Space,
+    Card,
+    Tag,
+    message,
+    Popconfirm,
+    Badge
+} from 'antd';
+import { SearchOutlined, PlusOutlined, EditOutlined, StopOutlined, CheckCircleOutlined } from '@ant-design/icons';
+import { Member, MemberGroup } from '../../types/member';
+import { MemberService } from '../../services/member.service';
+import { MemberGroupService } from '../../services/memberGroup.service';
+import { useNavigate } from 'react-router-dom';
+import { formatAmount } from '../../utils/format';
+import { BreadcrumbNav } from '../../components/BreadcrumbNav';
+
+const { Option } = Select;
+
+const MemberList: React.FC = () => {
+    const navigate = useNavigate();
+    const [members, setMembers] = useState<Member[]>([]);
+    const [memberGroups, setMemberGroups] = useState<MemberGroup[]>([]);
+    const [loading, setLoading] = useState(false);
+    const [search, setSearch] = useState('');
+    const [groupId, setGroupId] = useState<number | undefined>();
+    const [status, setStatus] = useState<string | undefined>();
+
+    const loadMembers = useCallback(async () => {
+        try {
+            setLoading(true);
+            const data = await MemberService.getMembers({
+                search,
+                groupId,
+                status
+            });
+            setMembers(data);
+        } catch (error) {
+            console.error('加载会员列表失败:', error);
+            message.error('加载会员列表失败');
+        } finally {
+            setLoading(false);
+        }
+    }, [search, groupId, status]);
+
+    const loadMemberGroups = async () => {
+        try {
+            const groups = await MemberGroupService.getMemberGroups();
+            setMemberGroups(groups);
+        } catch (error) {
+            console.error('加载会员组失�?', error);
+            message.error('加载会员组失�?);
+        }
+    };
+
+    useEffect(() => {
+        loadMembers();
+        loadMemberGroups();
+    }, [loadMembers]);
+
+    const handleToggleStatus = async (id: number, currentStatus: string) => {
+        try {
+            let newStatus: string;
+            if (currentStatus === 'pending') {
+                newStatus = 'normal'; // 审核通过
+            } else {
+                newStatus = currentStatus === 'normal' ? 'locked' : 'normal';
+            }
+            
+            await MemberService.toggleMemberStatus(id, newStatus as 'normal' | 'locked' | 'expired' | 'pending');
+            
+            let successMessage = '';
+            if (currentStatus === 'pending') {
+                successMessage = '会员审核已通过';
+            } else {
+                successMessage = `会员�?{newStatus === 'normal' ? '启用' : '停用'}`;
+            }
+            
+            message.success(successMessage);
+            loadMembers();
+        } catch (error) {
+            console.error('更改会员状态失�?', error);
+            message.error('更改会员状态失�?);
+        }
+    };
+
+    const columns = [
+        {
+            title: '会员姓名',
+            dataIndex: 'name',
+            key: 'name',
+        },
+        {
+            title: '手机�?,
+            dataIndex: 'phone',
+            key: 'phone',
+        },
+        {
+            title: '会员等级',
+            dataIndex: 'group',
+            key: 'group',
+            render: (group: any) => group ? group.name : '-'
+        },
+        {
+            title: '折扣�?,
+            dataIndex: ['group', 'discount'],
+            key: 'discount',
+            render: (rate: number) => rate ? `${rate * 100}%` : '-'
+        },
+        {
+            title: '余额',
+            dataIndex: 'balance',
+            key: 'balance',
+            render: (balance: any) => formatAmount(balance, '¥', '¥0.00')
+        },
+        {
+            title: '积分',
+            dataIndex: 'points',
+            key: 'points',
+            render: (points: any) => {
+                const numPoints = typeof points === 'number' ? points : parseInt(points);
+                return !isNaN(numPoints) ? numPoints : 0;
+            }
+        },
+        {
+            title: '状�?,
+            dataIndex: 'status',
+            key: 'status',
+            render: (status: string) => {
+                const statusMap = {
+                    normal: { status: 'success', text: '正常' },
+                    locked: { status: 'error', text: '停用' },
+                    expired: { status: 'warning', text: '过期' },
+                    pending: { status: 'processing', text: '待审�? }
+                };
+                const { status: badgeStatus, text } = statusMap[status as keyof typeof statusMap] || 
+                    { status: 'default', text: '未知' };
+                return <Badge status={badgeStatus as any} text={text} />;
+            }
+        },
+        {
+            title: '操作',
+            key: 'action',
+            render: (_: any, record: Member) => (
+                <Space size="middle">
+                    <Button 
+                        type="link" 
+                        icon={<EditOutlined />}
+                        onClick={() => navigate(`/members/${record.id}`)}
+                    >
+                        编辑
+                    </Button>
+                    {record.status === 'pending' ? (
+                        <Popconfirm
+                            title="确定要审核通过该会员吗?"
+                            onConfirm={() => handleToggleStatus(record.id, 'pending')}
+                            okText="确定"
+                            cancelText="取消"
+                        >
+                            <Button 
+                                type="link" 
+                                icon={<CheckCircleOutlined />}
+                                style={{ color: 'green' }}
+                            >
+                                审核通过
+                            </Button>
+                        </Popconfirm>
+                    ) : (
+                        <Popconfirm
+                            title={`确定�?{record.status === 'normal' ? '停用' : '启用'}该会员吗?`}
+                            onConfirm={() => handleToggleStatus(record.id, record.status)}
+                            okText="确定"
+                            cancelText="取消"
+                        >
+                            <Button 
+                                type="link" 
+                                danger={record.status === 'normal'}
+                                icon={record.status === 'normal' ? <StopOutlined /> : <CheckCircleOutlined />}
+                            >
+                                {record.status === 'normal' ? '停用' : '启用'}
+                            </Button>
+                        </Popconfirm>
+                    )}
+                    <Button 
+                        type="link" 
+                        onClick={() => navigate(`/members/${record.id}/recharge`)}
+                        disabled={record.status === 'pending'}
+                    >
+                        充�?                    </Button>
+                </Space>
+            ),
+        },
+    ];
+
+    return (
+        <>
+            <BreadcrumbNav currentPageName="会员管理" />
+            <Card title="会员列表">
+                <Space style={{ marginBottom: 16 }} size="middle">
+                    <Input
+                        placeholder="搜索会员姓名或手机号"
+                        prefix={<SearchOutlined />}
+                        style={{ width: 200 }}
+                        value={search}
+                        onChange={e => setSearch(e.target.value)}
+                    />
+                    <Select
+                        style={{ width: 120 }}
+                        placeholder="会员等级"
+                        allowClear
+                        value={groupId}
+                        onChange={setGroupId}
+                    >
+                        {memberGroups.map(group => (
+                            <Option key={group.id} value={group.id}>{group.name}</Option>
+                        ))}
+                    </Select>
+                    <Select
+                        style={{ width: 120 }}
+                        placeholder="会员状�?
+                        allowClear
+                        value={status}
+                        onChange={setStatus}
+                    >
+                        <Option value="normal">正常</Option>
+                        <Option value="locked">停用</Option>
+                        <Option value="expired">过期</Option>
+                        <Option value="pending">待审�?/Option>
+                    </Select>
+                    <Button
+                        type="primary"
+                        icon={<PlusOutlined />}
+                        onClick={() => navigate('/members/new')}
+                    >
+                        新增会员
+                    </Button>
+                    <Button
+                        onClick={() => navigate('/member-groups')}
+                    >
+                        会员等级管理
+                    </Button>
+                </Space>
+                <Table
+                    columns={columns}
+                    dataSource={Array.isArray(members) ? members : []}
+                    rowKey="id"
+                    loading={loading}
+                />
+            </Card>
+        </>
+    );
+};
+
+export default MemberList; 

@@ -1,0 +1,291 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.2 Chrome/134.0.6998.178 Electron/35.1.2 Safari/537.36" version="26.2.2">
+  <diagram name="书店管理系统功能模块图" id="bookstore-system-structure">
+    <mxGraphModel dx="1100" dy="5496" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="4681" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="system" value="书店管理系统" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;strokeWidth=2;" parent="1" vertex="1">
+          <mxGeometry x="820" y="-100" width="30" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="sales_mgmt" value="销售管理" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="1000" y="110" width="20" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="return_mgmt" value="退货管理" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="1170" y="110" width="20" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="inventory_mgmt" value="库存管理" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="490" y="110" width="20" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="member_mgmt" value="会员管理" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="678" y="110" width="20" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="report_mgmt" value="报表生成" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="825" y="110" width="20" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="sales_mgmt_1" value="查询库存" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="960" y="270" width="20" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="sales_mgmt_2" value="生成订单" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="1040" y="270" width="20" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="sales_mgmt_3" value="处理支付" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="1000" y="270" width="20" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="return_mgmt_1" value="验证退货请求" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="1130" y="270" width="20" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="return_mgmt_2" value="更新库存" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="1210" y="270" width="20" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="return_mgmt_3" value="处理退款" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="1170" y="270" width="20" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="inventory_mgmt_1" value="处理进货" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="450" y="270" width="20" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="inventory_mgmt_2" value="处理库存变动" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="530" y="270" width="20" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="inventory_mgmt_3" value="查询库存" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="490" y="270" width="20" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="member_mgmt_1" value="处理注册" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="638" y="270" width="20" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="member_mgmt_2" value="处理会员更新" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="718" y="270" width="20" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="member_mgmt_3" value="查询会员信息" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="678" y="270" width="20" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="report_mgmt_1" value="处理销售报表" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="785" y="270" width="20" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="report_mgmt_2" value="处理库存和会员报表" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="865" y="270" width="20" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="report_mgmt_3" value="处理个人报表" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="825" y="270" width="20" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="sales_mgmt_3_1" value="选择支付方式" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="960" y="410" width="20" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="sales_mgmt_3_2" value="验证支付信息" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="1040" y="410" width="20" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="sales_mgmt_3_3" value="调用支付接口" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="1000" y="410" width="20" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="return_mgmt_3_1" value="验证退货信息" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="1130" y="410" width="20" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="return_mgmt_3_2" value="处理退款金额" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="1210" y="410" width="20" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="return_mgmt_3_3" value="更新会员余额" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;direction=south;" parent="1" vertex="1">
+          <mxGeometry x="1170" y="410" width="20" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="system" target="sales_mgmt" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="835" y="80" />
+              <mxPoint x="1010" y="80" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;" parent="1" source="system" target="return_mgmt" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="835" y="80" />
+              <mxPoint x="1180" y="80" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;" parent="1" source="system" target="inventory_mgmt" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="835" y="80" />
+              <mxPoint x="500" y="80" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;" parent="1" source="system" target="member_mgmt" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="835" y="80" />
+              <mxPoint x="688" y="80" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;" parent="1" source="system" target="report_mgmt" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="835" y="80" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="sales_mgmt" target="sales_mgmt_1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="250" />
+              <mxPoint x="970" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="sales_mgmt" target="sales_mgmt_2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="250" />
+              <mxPoint x="1050" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;" parent="1" source="sales_mgmt" target="sales_mgmt_3" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="return_mgmt" target="return_mgmt_1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1180" y="250" />
+              <mxPoint x="1140" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="return_mgmt" target="return_mgmt_2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1180" y="250" />
+              <mxPoint x="1220" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;" parent="1" source="return_mgmt" target="return_mgmt_3" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1180" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="inventory_mgmt" target="inventory_mgmt_1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="250" />
+              <mxPoint x="460" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="inventory_mgmt" target="inventory_mgmt_2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="250" />
+              <mxPoint x="540" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;" parent="1" source="inventory_mgmt" target="inventory_mgmt_3" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="member_mgmt" target="member_mgmt_1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="688" y="250" />
+              <mxPoint x="648" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="member_mgmt" target="member_mgmt_2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="688" y="250" />
+              <mxPoint x="728" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;" parent="1" source="member_mgmt" target="member_mgmt_3" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="688" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="report_mgmt" target="report_mgmt_1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="835" y="250" />
+              <mxPoint x="795" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e19" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="report_mgmt" target="report_mgmt_2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="835" y="250" />
+              <mxPoint x="875" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e20" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;" parent="1" source="report_mgmt" target="report_mgmt_3" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="835" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e21" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="sales_mgmt_3" target="sales_mgmt_3_1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="390" />
+              <mxPoint x="970" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e22" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="sales_mgmt_3" target="sales_mgmt_3_2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="390" />
+              <mxPoint x="1050" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e23" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;" parent="1" source="sales_mgmt_3" target="sales_mgmt_3_3" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e24" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="return_mgmt_3" target="return_mgmt_3_1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1180" y="390" />
+              <mxPoint x="1140" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e25" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="return_mgmt_3" target="return_mgmt_3_2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1180" y="390" />
+              <mxPoint x="1220" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e26" value="" style="endArrow=classic;html=1;rounded=0;orthogonal=1;" parent="1" source="return_mgmt_3" target="return_mgmt_3_3" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1180" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,173 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.2 Chrome/134.0.6998.178 Electron/35.1.2 Safari/537.36" version="26.2.2">
+  <diagram id="dfd_level_1_refined" name="1层DFD (优化版)">
+    <mxGraphModel dx="1100" dy="1715" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1150" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="entity-admin" value="管理员" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="890" y="30" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="entity-operator" value="操作员" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="390" y="-70" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="entity-member" value="会员" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="650" y="-20" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="entity-customer" value="顾客" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="120" y="10" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="proc-sales" value="1. 销售处理" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="110" y="240" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="proc-return" value="2. 退货处理" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="330" y="250" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="proc-inventory" value="3. 库存管理" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="530" y="240" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="proc-member" value="4. 会员管理" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="710" y="240" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="proc-report" value="5. 报表生成" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="900" y="240" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ds-books" value="图书信息库" style="shape=partialRectangle;whiteSpace=wrap;html=1;right=0;resizeWidth=1;fillColor=none;strokeWidth=1;" parent="1" vertex="1">
+          <mxGeometry x="100" y="570" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ds-orders" value="订单信息库" style="shape=partialRectangle;whiteSpace=wrap;html=1;right=0;resizeWidth=1;fillColor=none;strokeWidth=1;" parent="1" vertex="1">
+          <mxGeometry x="320" y="570" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ds-inventory" value="库存信息库" style="shape=partialRectangle;whiteSpace=wrap;html=1;right=0;resizeWidth=1;fillColor=none;strokeWidth=1;" parent="1" vertex="1">
+          <mxGeometry x="520" y="580" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ds-members" value="会员信息库" style="shape=partialRectangle;whiteSpace=wrap;html=1;right=0;resizeWidth=1;fillColor=none;strokeWidth=1;" parent="1" vertex="1">
+          <mxGeometry x="760" y="580" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-admin-req" value="报表请求" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;entryX=0.75;entryY=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" parent="1" source="entity-admin" target="proc-report" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-admin-rep" value="报表数据" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;exitX=0.25;exitY=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;exitDx=0;exitDy=0;" parent="1" source="proc-report" target="entity-admin" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-op-sale" value="销售订单" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="entity-operator" target="proc-sales" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-op-return" value="退货请求" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;entryX=1;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="entity-operator" target="proc-return" edge="1">
+          <mxGeometry x="-0.5789" relative="1" as="geometry">
+            <mxPoint x="449.99767441860473" y="60" as="sourcePoint" />
+            <mxPoint x="379.3" y="250" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-op-receipt" value="销售收据" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;" parent="1" source="proc-sales" target="entity-operator" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-op-stock" value="库存查询" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;" parent="1" source="proc-inventory" target="entity-operator" edge="1">
+          <mxGeometry x="-0.354" y="-3" relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-mem-reg" value="注册信息, 账户查询" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;entryX=0.5;entryY=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" parent="1" source="entity-member" target="proc-member" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-mem-order" value="购买订单" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;entryX=1;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="entity-member" target="proc-sales" edge="1">
+          <mxGeometry x="0.2334" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-mem-details" value="账户详情, 积分数据" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" parent="1" source="proc-member" target="entity-member" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-mem-orderdetails" value="订单详情" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="proc-sales" target="entity-member" edge="1">
+          <mxGeometry x="0.1921" y="1" relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-cust-req" value="购买请求" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;entryX=0;entryY=0;exitX=0;exitY=1;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" parent="1" source="entity-customer" target="proc-sales" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-cust-ret" value="退货请求" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" parent="1" source="entity-customer" target="proc-return" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-cust-receipt" value="销售收据" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;" parent="1" source="proc-sales" target="entity-customer" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-ps-db" value="读:图书信息" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;exitX=0.25;exitY=1;entryX=0.25;entryY=0;" parent="1" source="proc-sales" target="ds-books" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-ps-do" value="写:订单" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;exitX=0.5;exitY=1;entryX=0.25;entryY=0;" parent="1" source="proc-sales" target="ds-orders" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-ps-di" value="更新:库存(从DS)" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;exitX=0.75;exitY=1;entryX=0.25;entryY=0;" parent="1" source="proc-sales" target="ds-inventory" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-pr-do" value="读/更新:订单" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="proc-return" target="ds-orders" edge="1">
+          <mxGeometry x="-0.3087" y="3" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-pr-di" value="更新:库存(从DS)" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;exitX=0.75;exitY=1;entryX=0.5;entryY=0;" parent="1" source="proc-return" target="ds-inventory" edge="1">
+          <mxGeometry x="0.399" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-pi-di" value="读/写:库存" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="proc-inventory" target="ds-inventory" edge="1">
+          <mxGeometry x="-0.572" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-pm-dm" value="读/写:会员信息" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" parent="1" source="proc-member" target="ds-members" edge="1">
+          <mxGeometry x="0.2831" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-ps-dm" value="更新:积分/余额" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;exitX=1;exitY=0.75;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" parent="1" source="proc-sales" target="ds-members" edge="1">
+          <mxGeometry x="-0.6394" y="-2" relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-prp-ds" value="读:订单数据" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;exitX=0.25;exitY=1;entryX=1;entryY=0.5;exitDx=0;exitDy=0;" parent="1" source="proc-report" target="ds-orders" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-prp-ds2" value="读:库存数据" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;exitX=0.6;exitY=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" parent="1" source="proc-report" target="ds-inventory" edge="1">
+          <mxGeometry x="-0.215" relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-prp-ds3" value="读:会员数据" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;exitX=0.75;exitY=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitDx=0;exitDy=0;" parent="1" source="proc-report" target="ds-members" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-prp-ds4" value="读:图书数据" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;exitX=0.2;exitY=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" parent="1" source="proc-report" target="ds-books" edge="1">
+          <mxGeometry x="-0.1975" y="2" relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AKWzHwr5f6WD0u4WEb7f-2" value="入库更新" style="edgeStyle=none;html=1;endArrow=classic;endFill=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" parent="1" source="entity-operator" target="proc-inventory" edge="1">
+          <mxGeometry x="0.217" y="-1" relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="630" y="250" as="sourcePoint" />
+            <mxPoint x="640" y="150" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,30 @@
+项目基于mysql数据库开发，前端使用nodejs，使用前请下载好，之后点击“第一次请运行此脚本.bat”，会提示输入账号密码
+账号填root，密码填写自己的密码，如果没有初始化过mysql，密码空填即可
+右键管理员身份运行powershell
+
+# 检查并安装 Chocolatey
+if (-not (Get-Command choco -ErrorAction SilentlyContinue)) {
+    Set-ExecutionPolicy Bypass -Scope Process -Force
+    [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072
+    iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
+}
+ 然后
+# 安装 MySQL 和 Node.js
+choco install mysql -y
+choco install nodejs-lts -y
+
+一些个性化的细节：
+1. \Bookstore_management_system\frontend\src\components\SideMenu.tsx 540行左右可以编辑写入自己信息
+
+2.初始化时，所有书籍的显示都为空，需要自己上传。根目录下的图片文件夹有一些初始图片。
+
+3.用户协议以及隐私政策在\Bookstore_management_system\frontend\src\pages\common的AgreementModal.tsx以及PrivacyModal.tsx里，按需求自己更新
+
+4.关于邮件服务的配置，以qq邮箱为例，请前往qq邮箱-账号与安全-安全设置，生成自己的授权码，然后填写授权码与QQ邮箱，可以自己在backend的.env文件里更新，也可以运行“第一次请运行此脚本.bat
+
+5.使用时，请勿关闭前后端的终端。第一次构建时需要大量编译，速度较慢约为十分钟，请耐心等待
+
+6.  初始管理员账号：admin
+     密码：admin123
+
+7.如果遇到端口被占用，请在终端输入命令 taskkill /F /IM node.exe

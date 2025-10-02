@@ -1,0 +1,1166 @@
+/* CustomerLayout样式 */
+
+/* 菜单项悬停和选中效果 */
+.customer-menu .ant-menu-item {
+  position: relative;
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1) !important;
+  border-bottom: 2px solid transparent !important;
+  overflow: hidden;
+}
+
+.customer-menu .ant-menu-item:hover,
+.customer-menu .ant-menu-item-selected {
+  color: #1890ff !important;
+  background-color: rgba(24, 144, 255, 0.05) !important;
+}
+
+/* 底部指示条动画 */
+.customer-menu .ant-menu-item::after {
+  position: absolute;
+  content: '';
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 50%;
+  background-color: #1890ff;
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1) !important;
+}
+
+.customer-menu .ant-menu-item:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+.customer-menu .ant-menu-item-selected::after {
+  width: 100%;
+  left: 0;
+}
+
+/* 点击涟漪效果 */
+.customer-menu .ant-menu-item::before {
+  content: '';
+  position: absolute;
+  display: block;
+  border-radius: 50%;
+  width: 0;
+  height: 0;
+  top: 50%;
+  left: 50%;
+  background: rgba(24, 144, 255, 0.15);
+  transform: translate(-50%, -50%);
+  opacity: 1;
+  transition: width 0.5s ease-out, height 0.5s ease-out, opacity 0.5s ease-out;
+}
+
+.customer-menu .ant-menu-item:active::before {
+  width: 200px;
+  height: 200px;
+  opacity: 0;
+  transition: all 0.5s ease-out;
+}
+
+/* 菜单图标过渡效果 */
+.customer-menu .ant-menu-item .anticon {
+  transition: transform 0.3s cubic-bezier(0.645, 0.045, 0.355, 1) !important;
+  margin-right: 8px;
+}
+
+.customer-menu .ant-menu-item:hover .anticon {
+  transform: scale(1.2);
+}
+
+/* 菜单项文字过渡效果 */
+.customer-menu .ant-menu-title-content {
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1) !important;
+  display: inline-block;
+}
+
+.customer-menu .ant-menu-item:hover .ant-menu-title-content {
+  transform: translateX(4px);
+}
+
+/* 用户头像按钮过渡效果 */
+.customer-avatar-button {
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1) !important;
+  overflow: hidden;
+  position: relative;
+}
+
+.customer-avatar-button:hover {
+  background-color: rgba(0, 0, 0, 0.03) !important;
+  transform: translateY(-2px);
+}
+
+.customer-avatar-button:active {
+  transform: translateY(0px);
+}
+
+/* 按钮点击涟漪效果 */
+.customer-avatar-button::before {
+  content: '';
+  position: absolute;
+  display: block;
+  border-radius: 50%;
+  width: 0;
+  height: 0;
+  top: 50%;
+  left: 50%;
+  background: rgba(24, 144, 255, 0.25);
+  transform: translate(-50%, -50%);
+  opacity: 1;
+}
+
+.customer-avatar-button:active::before {
+  width: 120px;
+  height: 120px;
+  opacity: 0;
+  transition: all 0.6s;
+}
+
+/* 页面内容容器过渡效果 */
+.customer-content {
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1) !important;
+  transform-origin: center center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-radius: 8px !important;
+  overflow: hidden;
+}
+
+.customer-content:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* 顶部导航栏过渡动效 */
+.customer-header {
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1) !important;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.customer-header:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* 页脚过渡效果 */
+.customer-footer {
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1) !important;
+  color: rgba(0, 0, 0, 0.65);
+}
+
+.customer-footer:hover {
+  background-color: rgba(0, 0, 0, 0.01);
+  color: rgba(0, 0, 0, 0.85);
+}
+
+/* 页面加载过渡动画 */
+.page-loading-enter {
+  opacity: 0;
+}
+
+.page-loading-enter-active {
+  opacity: 1;
+  transition: opacity 300ms;
+}
+
+.page-loading-exit {
+  opacity: 1;
+}
+
+.page-loading-exit-active {
+  opacity: 0;
+  transition: opacity 300ms;
+}
+
+/* 菜单项高亮指示器动画 */
+.menu-indicator {
+  position: absolute;
+  height: 3px;
+  bottom: 0;
+  left: 0;
+  background-color: #1890ff;
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+/* 文本渐变效果 */
+.gradient-text {
+  background: linear-gradient(90deg, #1890ff, #0050b3);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  transition: all 0.3s ease;
+}
+
+.gradient-text:hover {
+  background: linear-gradient(90deg, #0050b3, #1890ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+/* 页面切换淡入淡出效果 */
+.fade-page-enter {
+  opacity: 0;
+}
+
+.fade-page-enter-active {
+  opacity: 1;
+  transition: opacity 300ms;
+}
+
+.fade-page-exit {
+  opacity: 1;
+}
+
+.fade-page-exit-active {
+  opacity: 0;
+  transition: opacity 300ms;
+}
+
+/* 页面切换淡入淡出效果 */
+.fade-page-enter {
+  opacity: 0;
+}
+
+.fade-page-enter-active {
+  opacity: 1;
+  transition: opacity 300ms ease-in-out;
+}
+
+.fade-page-exit {
+  opacity: 1;
+}
+
+.fade-page-exit-active {
+  opacity: 0;
+  transition: opacity 300ms ease-in-out;
+}
+
+/* 向上滑动动画 */
+.slide-up-enter {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.slide-up-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 300ms ease-in-out, transform 300ms ease-in-out;
+}
+
+.slide-up-exit {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.slide-up-exit-active {
+  opacity: 0;
+  transform: translateY(-30px);
+  transition: opacity 300ms ease-in-out, transform 300ms ease-in-out;
+}
+
+/* 向下滑动动画 */
+.slide-down-enter {
+  opacity: 0;
+  transform: translateY(-30px);
+}
+
+.slide-down-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 300ms ease-in-out, transform 300ms ease-in-out;
+}
+
+.slide-down-exit {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.slide-down-exit-active {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 300ms ease-in-out, transform 300ms ease-in-out;
+}
+
+/* 向左滑动动画 */
+.slide-left-enter {
+  opacity: 0;
+  transform: translateX(30px);
+}
+
+.slide-left-enter-active {
+  opacity: 1;
+  transform: translateX(0);
+  transition: opacity 300ms ease-in-out, transform 300ms ease-in-out;
+}
+
+.slide-left-exit {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.slide-left-exit-active {
+  opacity: 0;
+  transform: translateX(-30px);
+  transition: opacity 300ms ease-in-out, transform 300ms ease-in-out;
+}
+
+/* 向右滑动动画 */
+.slide-right-enter {
+  opacity: 0;
+  transform: translateX(-30px);
+}
+
+.slide-right-enter-active {
+  opacity: 1;
+  transform: translateX(0);
+  transition: opacity 300ms ease-in-out, transform 300ms ease-in-out;
+}
+
+.slide-right-exit {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.slide-right-exit-active {
+  opacity: 0;
+  transform: translateX(30px);
+  transition: opacity 300ms ease-in-out, transform 300ms ease-in-out;
+}
+
+/* 缩放动画效果 */
+.zoom-enter {
+  opacity: 0;
+  transform: scale(0.9);
+}
+
+.zoom-enter-active {
+  opacity: 1;
+  transform: scale(1);
+  transition: opacity 300ms ease-in-out, transform 300ms ease-in-out;
+}
+
+.zoom-exit {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.zoom-exit-active {
+  opacity: 0;
+  transform: scale(1.1);
+  transition: opacity 300ms ease-in-out, transform 300ms ease-in-out;
+}
+
+/* PageContent组件的基础样式 */
+.page-content {
+  position: relative;
+  animation: fadeIn 0.5s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* 各种页面过渡动画类型对应的容器 */
+.page-content-slide-up {
+  position: relative;
+  animation: slideUpIn 0.5s ease forwards;
+}
+
+@keyframes slideUpIn {
+  from { 
+    opacity: 0;
+    transform: translateY(30px); 
+  }
+  to { 
+    opacity: 1;
+    transform: translateY(0); 
+  }
+}
+
+.page-content-slide-down {
+  position: relative;
+  animation: slideDownIn 0.5s ease forwards;
+}
+
+@keyframes slideDownIn {
+  from { 
+    opacity: 0;
+    transform: translateY(-30px); 
+  }
+  to { 
+    opacity: 1;
+    transform: translateY(0); 
+  }
+}
+
+.page-content-slide-left {
+  position: relative;
+  animation: slideLeftIn 0.5s ease forwards;
+}
+
+@keyframes slideLeftIn {
+  from { 
+    opacity: 0;
+    transform: translateX(-30px); 
+  }
+  to { 
+    opacity: 1;
+    transform: translateX(0); 
+  }
+}
+
+.page-content-slide-right {
+  position: relative;
+  animation: slideRightIn 0.5s ease forwards;
+}
+
+@keyframes slideRightIn {
+  from { 
+    opacity: 0;
+    transform: translateX(30px); 
+  }
+  to { 
+    opacity: 1;
+    transform: translateX(0); 
+  }
+}
+
+.page-content-zoom {
+  position: relative;
+  animation: zoomIn 0.5s ease forwards;
+}
+
+@keyframes zoomIn {
+  from { 
+    opacity: 0;
+    transform: scale(0.9); 
+  }
+  to { 
+    opacity: 1;
+    transform: scale(1); 
+  }
+}
+
+/* ====== AnimatedIcon 组件动画效果 ====== */
+
+/* 基础样式 */
+.animated-icon {
+  position: relative;
+  border-radius: 4px;
+  padding: 4px;
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+.animated-icon:hover {
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+/* 脉冲动画 */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.icon-pulse {
+  animation: pulse 1s infinite;
+}
+
+/* 弹跳动画 */
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
+}
+
+.icon-bounce {
+  animation: bounce 1s infinite;
+}
+
+/* 摇晃动画 */
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  10%, 30%, 50%, 70%, 90% {
+    transform: translateX(-5px);
+  }
+  20%, 40%, 60%, 80% {
+    transform: translateX(5px);
+  }
+}
+
+.icon-shake {
+  animation: shake 0.8s infinite;
+}
+
+/* 旋转动画 */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.icon-rotate {
+  animation: rotate 1.5s linear infinite;
+}
+
+/* 缩放动画 */
+@keyframes zoom {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.3);
+  }
+}
+
+.icon-zoom {
+  animation: zoom 1s infinite;
+}
+
+/* 高亮效果 */
+.animated-icon-highlight {
+  position: relative;
+  overflow: hidden;
+}
+
+.animated-icon-highlight::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: rgba(255, 255, 255, 0.2);
+  transform: rotate(30deg);
+  animation: highlight-shine 3s linear infinite;
+}
+
+@keyframes highlight-shine {
+  0% {
+    transform: translateX(-100%) rotate(30deg);
+  }
+  100% {
+    transform: translateX(100%) rotate(30deg);
+  }
+}
+
+/* 通知数字动画 */
+@keyframes badge-scale {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+}
+
+.ant-badge-count {
+  animation: badge-scale 2s infinite;
+}
+
+/* ====== RippleButton 组件动画效果 ====== */
+
+/* 波纹按钮容器 */
+.ripple-button-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+/* 按钮内部效果 */
+.ripple-button-container button {
+  position: relative;
+  z-index: 1;
+}
+
+/* 波纹效果动画 */
+@keyframes ripple {
+  0% {
+    transform: scale(0);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0;
+  }
+}
+
+/* 鼠标悬停时的效果 */
+.ripple-button-container:hover {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* 鼠标按下时的效果 */
+.ripple-button-container:active {
+  transform: translateY(1px);
+}
+
+/* 波纹按钮悬停提升效果 */
+.ripple-button-container {
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+/* 增加悬浮效果 */
+.ripple-button-container:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.15);
+}
+
+/* 按钮点击效果 */
+.ripple-button-container:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(24, 144, 255, 0.1);
+}
+
+/* 波纹特效 */
+.ripple-effect {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  background-color: rgba(24, 144, 255, 0.35);
+  transform: scale(0);
+  animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* 按钮内容过渡 */
+.ripple-button-container button * {
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+/* 主要按钮特殊效果 */
+.ripple-button-container button.ant-btn-primary:hover {
+  background: linear-gradient(90deg, #1890ff, #0050b3);
+  border-color: #0050b3;
+}
+
+/* 按钮悬停变大效果 */
+.ripple-button-container button:hover {
+  transform: scale(1.02);
+}
+
+/* ====== FunNotification 组件动画效果 ====== */
+
+/* 宝藏图标容器 */
+.treasure-icon {
+  position: relative;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+  background-color: rgba(250, 173, 20, 0.1);
+}
+
+/* 悬停效果 */
+.treasure-icon:hover {
+  transform: scale(1.1);
+  background-color: rgba(250, 173, 20, 0.2);
+}
+
+/* 发光效果 */
+.treasure-glow {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(250, 173, 20, 0.2) 0%, rgba(250, 173, 20, 0) 70%);
+  animation: treasure-pulse 2s infinite;
+}
+
+@keyframes treasure-pulse {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.3;
+  }
+  100% {
+    transform: scale(0.8);
+    opacity: 0.7;
+  }
+}
+
+/* 主图标动画 */
+.treasure-icon-main {
+  z-index: 2;
+  animation: treasure-bounce 1.5s ease infinite;
+}
+
+@keyframes treasure-bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-5px);
+  }
+  60% {
+    transform: translateY(-2px);
+  }
+}
+
+/* 点击效果 */
+.treasure-icon:active {
+  transform: scale(0.9);
+  background-color: rgba(250, 173, 20, 0.3);
+}
+
+/* 事实卡片样式 */
+.fact-card {
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  background-color: rgba(24, 144, 255, 0.03);
+}
+
+.fact-card:hover {
+  box-shadow: 0 4px 12px rgba(24, 144, 255, 0.15);
+  transform: translateY(-2px);
+}
+
+/* 书籍寻宝游戏容器 */
+.treasure-game-container {
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.treasure-game-container:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background-color: rgba(250, 173, 20, 0.03);
+}
+
+/* 书籍寻宝图标动画 */
+.treasure-book {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* 目标书籍高亮样式 */
+.highlight-target {
+  z-index: 10;
+  animation: highlight-pulse 1s infinite ease-in-out !important;
+  filter: brightness(1.5) drop-shadow(0 0 5px rgba(255, 215, 0, 0.8)) !important;
+}
+
+@keyframes highlight-pulse {
+  0%, 100% {
+    transform: scale(1.2);
+  }
+  50% {
+    transform: scale(1.5);
+  }
+}
+
+/* 特殊道具淡出动画 */
+@keyframes special-item-fadeout {
+  0% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+/* 漂浮效果 */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* 闪烁效果 */
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* 高亮效果 - 移除不需要的书籍黄色方框 */
+.treasure-book::after {
+  content: none;
+}
+
+/* 特殊道具动画 */
+.special-item {
+  position: relative;
+  z-index: 2;
+  transition: all 0.3s ease;
+}
+
+.special-item:hover {
+  transform: scale(1.2);
+  filter: brightness(1.2);
+}
+
+/* 收集特效 */
+@keyframes collect {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.5);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(0);
+    opacity: 0;
+  }
+}
+
+/* 游戏胜利动画 */
+@keyframes victory-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(82, 196, 26, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(82, 196, 26, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(82, 196, 26, 0);
+  }
+}
+
+/* 彩色粒子动画 */
+@keyframes confetti {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(300px) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+/* 关卡提升动画 */
+@keyframes level-up {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.5);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* 寻宝游戏书籍标签效果 */
+.book-tag {
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.book-tag:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.book-tag::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: rgba(255, 255, 255, 0.2);
+  transform: rotate(30deg);
+  animation: highlight-shine 3s linear infinite;
+}
+
+/* 游戏得分增加动画 */
+@keyframes score-increase {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.5) translateY(-10px);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(1) translateY(-20px);
+    opacity: 0;
+  }
+}
+
+/* 阶段性奖励特效 */
+.reward-effect {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.8) 0%, rgba(255, 215, 0, 0) 70%);
+  animation: reward-pulse 1.5s ease-out;
+  pointer-events: none;
+}
+
+@keyframes reward-pulse {
+  0% {
+    transform: scale(0);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(3);
+    opacity: 0;
+  }
+}
+
+/* 书籍收藏展示效果 */
+.collected-books-container {
+  border-radius: 8px;
+  background-color: rgba(0, 0, 0, 0.02);
+  padding: 12px;
+  margin-top: 16px;
+  transition: all 0.3s ease;
+}
+
+.collected-books-container:hover {
+  background-color: rgba(0, 0, 0, 0.03);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* 级别提升动画 */
+.level-up-animation {
+  animation: level-up 1s;
+}
+
+@keyframes level-up {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.5);
+    opacity: 0.8;
+    box-shadow: 0 0 20px rgba(24, 144, 255, 0.8);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* 胜利界面增强效果 */
+.treasure-found-container {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* 更丰富的彩色粒子动画 */
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(500px) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+@keyframes confetti-sway {
+  0% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(20px) rotate(5deg);
+  }
+  50% {
+    transform: translateX(-5px) rotate(-10deg);
+  }
+  75% {
+    transform: translateX(-15px) rotate(5deg);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes confetti-rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.confetti-container {
+  position: absolute;
+  top: -150px;
+  left: -100px;
+  width: calc(100% + 200px);
+  height: calc(100% + 300px);
+  overflow: visible;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.confetti-particle {
+  position: absolute;
+  background-color: var(--color);
+  border-radius: var(--radius);
+  animation: 
+    confetti-fall var(--fall-duration) cubic-bezier(0.4, 0, 0.2, 1) forwards,
+    confetti-sway var(--sway-duration) ease-in-out infinite,
+    confetti-rotate var(--rotate-duration, 3s) linear infinite;
+  animation-delay: var(--delay);
+  transform-origin: center center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+/* 胜利时的光芒效果 */
+.victory-shine {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(
+    circle at center,
+    rgba(255, 215, 0, 0.7) 0%,
+    rgba(255, 215, 0, 0) 70%
+  );
+  opacity: 0;
+  animation: victory-shine 2s ease-out forwards;
+  pointer-events: none;
+  z-index: 5;
+}
+
+@keyframes victory-shine {
+  0% {
+    opacity: 0;
+    transform: scale(0);
+  }
+  50% {
+    opacity: 0.5;
+    transform: scale(1.2);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.5);
+  }
+}
+
+/* 脉动边框效果 */
+.pulsing-border {
+  position: relative;
+  z-index: 1;
+}
+
+.pulsing-border::before {
+  content: '';
+  position: absolute;
+  top: -3px;
+  left: -3px;
+  right: -3px;
+  bottom: -3px;
+  border: 2px solid rgba(82, 196, 26, 0.6);
+  border-radius: 10px;
+  animation: border-pulse 2s infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes border-pulse {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.5;
+    transform: scale(1.03);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* 3D翻转效果 */
+.flip-card {
+  perspective: 1000px;
+  transform-style: preserve-3d;
+  transition: transform 0.6s;
+}
+
+.flip-card:hover {
+  transform: rotateY(10deg);
+}
+
+.flip-card-inner {
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(10deg);
+}
+
+/* 金币收集效果 */
+@keyframes coin-collect {
+  0% {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.5) rotate(180deg);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(0) rotate(360deg);
+    opacity: 0;
+  }
+} 

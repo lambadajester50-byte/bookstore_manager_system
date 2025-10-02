@@ -1,0 +1,1011 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.2 Chrome/134.0.6998.178 Electron/35.1.2 Safari/537.36" version="26.2.2">
+  <diagram id="UTwWzi5qEzPUcwYMKEby" name="第 1 页">
+    <mxGraphModel dx="3143" dy="2329" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4681" pageHeight="6622" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="user_entity" value="用户" style="shape=rectangle;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="798.6700000000001" y="590" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="member_group_entity" value="会员组" style="shape=rectangle;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="200" y="1230" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="member_entity" value="会员" style="shape=rectangle;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1230" y="1220" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="product_entity" value="商品(图书)" style="shape=rectangle;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2200" y="2000" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sale_entity" value="销售单" style="shape=rectangle;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1500" y="600" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sale_item_entity" value="销售明细" style="shape=doubleRectangle;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2200" y="1300" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="return_entity" value="退货单" style="shape=rectangle;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2800" y="600" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="return_item_entity" value="退货明细" style="shape=doubleRectangle;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2800" y="1300" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="transaction_log_entity" value="交易记录" style="shape=rectangle;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="1880" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="points_log_entity" value="积分记录" style="shape=rectangle;perimeter=rectanglePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="740" y="1650" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="user_attr_id" value="&lt;u&gt;id&lt;/u&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;" parent="1" vertex="1">
+          <mxGeometry x="640.0000000000001" y="550" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="user_attr_username" value="用户名" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="720.0000000000001" y="500" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="user_attr_password" value="密码" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="900.0000000000001" y="510" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="user_attr_realName" value="真实姓名" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="990.0000000000001" y="550" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="user_attr_role" value="角色" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1000" y="650" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="user_attr_isActive" value="是否激活" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="900.0000000000001" y="690" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="user_attr_createdAt" value="创建时间" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="698.6700000000001" y="670" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="user_attr_updatedAt" value="更新时间" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="640.0000000000001" y="610" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_user_id" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="user_entity" target="user_attr_id" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_user_username" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="user_entity" target="user_attr_username" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_user_password" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="user_entity" target="user_attr_password" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_user_realName" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="user_entity" target="user_attr_realName" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_user_role" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="user_entity" target="user_attr_role" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_user_isActive" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="user_entity" target="user_attr_isActive" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_user_createdAt" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="user_entity" target="user_attr_createdAt" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_user_updatedAt" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="user_entity" target="user_attr_updatedAt" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mg_attr_id" value="&lt;u&gt;id&lt;/u&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;" parent="1" vertex="1">
+          <mxGeometry x="60" y="1175" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="mg_attr_name" value="名称" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="40" y="1240" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="mg_attr_discount" value="折扣率" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="180" y="1130" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="mg_attr_pointsRate" value="积分率" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="340" y="1140" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="mg_attr_description" value="描述" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="400" y="1300" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="mg_attr_isDefault" value="是否默认" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="300" y="1340" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="mg_attr_createdAt" value="创建时间" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="170" y="1340" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="mg_attr_updatedAt" value="更新时间" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="80" y="1300" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_mg_id" style="edgeStyle=none;html=1;endArrow=none;endFill=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" parent="1" source="member_group_entity" target="mg_attr_id" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="152.42640687119274" y="1235.857864376269" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_mg_name" style="edgeStyle=none;html=1;endArrow=none;endFill=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="member_group_entity" target="mg_attr_name" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_mg_discount" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="member_group_entity" target="mg_attr_discount" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_mg_pointsRate" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="member_group_entity" target="mg_attr_pointsRate" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_mg_description" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="member_group_entity" target="mg_attr_description" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_mg_isDefault" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="member_group_entity" target="mg_attr_isDefault" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_mg_createdAt" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="member_group_entity" target="mg_attr_createdAt" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_mg_updatedAt" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="member_group_entity" target="mg_attr_updatedAt" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="member_attr_id" value="&lt;u&gt;id&lt;/u&gt; (外键)" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1620" y="1170" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="member_attr_name" value="姓名" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1160" y="1100" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="member_attr_idNumber" value="身份证号" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1320" y="1020" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="member_attr_phone" value="电话" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1450" y="1020" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="member_attr_email" value="邮箱" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1480" y="1090" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="member_attr_address" value="地址" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1490" y="1150" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="member_attr_groupId" value="组ID (外键)" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1510" y="1210" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="member_attr_balance" value="余额" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1510" y="1260" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="member_attr_points" value="积分" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1520" y="1310" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="member_attr_validUntil" value="有效期至" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1500" y="1360" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="member_attr_status" value="状态" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1490" y="1420" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="member_attr_createdAt" value="创建时间" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1440" y="1480" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="member_attr_updatedAt" value="更新时间" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1320" y="1460" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_member_id" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="member_entity" target="member_attr_id" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_member_name" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="member_entity" target="member_attr_name" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_member_idNumber" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="member_entity" target="member_attr_idNumber" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_member_phone" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="member_entity" target="member_attr_phone" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_member_email" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="member_entity" target="member_attr_email" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_member_address" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="member_entity" target="member_attr_address" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_member_groupId" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="member_entity" target="member_attr_groupId" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_member_balance" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="member_entity" target="member_attr_balance" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_member_points" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="member_entity" target="member_attr_points" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_member_validUntil" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="member_entity" target="member_attr_validUntil" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_member_status" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="member_entity" target="member_attr_status" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_member_createdAt" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="member_entity" target="member_attr_createdAt" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_member_updatedAt" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="member_entity" target="member_attr_updatedAt" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="product_attr_id" value="&lt;u&gt;id&lt;/u&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;" parent="1" vertex="1">
+          <mxGeometry x="1940" y="1840" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="product_attr_code" value="商品编码" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2070" y="1840" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="product_attr_name" value="名称(书名)" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2320" y="1890" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="product_attr_category" value="类别" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1900" y="1890" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="product_attr_author" value="作者" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2281" y="2190" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="product_attr_publisher" value="出版社" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2420" y="1920" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="product_attr_publishDate" value="出版日期" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2420" y="1980" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="product_attr_isbn" value="ISBN" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;" parent="1" vertex="1">
+          <mxGeometry x="2420" y="2040" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="product_attr_unit" value="单位" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1890" y="1945" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="product_attr_price" value="价格" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1910" y="2000" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="product_attr_costPrice" value="成本价" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1930" y="2060" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="product_attr_stock" value="库存" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1980" y="2110" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="product_attr_alertStock" value="库存预警" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2450" y="2100" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="product_attr_description" value="描述" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2450" y="2160" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="product_attr_status" value="状态" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2450" y="2230" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="product_attr_createdAt" value="创建时间" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2010" y="2170" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="product_attr_updatedAt" value="更新时间" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2150" y="2190" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_product_id" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="product_entity" target="product_attr_id" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_product_code" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="product_entity" target="product_attr_code" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_product_name" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="product_entity" target="product_attr_name" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_product_category" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="product_entity" target="product_attr_category" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_product_author" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="product_entity" target="product_attr_author" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_product_publisher" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="product_entity" target="product_attr_publisher" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_product_publishDate" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="product_entity" target="product_attr_publishDate" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_product_isbn" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="product_entity" target="product_attr_isbn" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_product_unit" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="product_entity" target="product_attr_unit" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_product_price" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="product_entity" target="product_attr_price" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_product_costPrice" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="product_entity" target="product_attr_costPrice" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_product_stock" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="product_entity" target="product_attr_stock" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_product_alertStock" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="product_entity" target="product_attr_alertStock" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_product_description" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="product_entity" target="product_attr_description" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_product_status" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="product_entity" target="product_attr_status" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_product_createdAt" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="product_entity" target="product_attr_createdAt" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_product_updatedAt" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="product_entity" target="product_attr_updatedAt" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sale_attr_id" value="&lt;u&gt;id&lt;/u&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;" parent="1" vertex="1">
+          <mxGeometry x="1300" y="450" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sale_attr_orderNumber" value="订单号" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1440" y="450" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sale_attr_memberId" value="会员ID (外键)" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1580" y="450" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sale_attr_totalAmount" value="总金额" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1720" y="450" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sale_attr_discountAmount" value="折扣金额" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1720" y="510" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sale_attr_actualAmount" value="实付金额" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1720" y="570" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sale_attr_usedBalance" value="使用余额" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1730" y="650" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sale_attr_earnedPoints" value="获得积分" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1740" y="710" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sale_attr_paymentMethod" value="支付方式" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1720" y="765" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sale_attr_operatorId" value="操作员ID (外键)" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1580" y="750" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sale_attr_remark" value="备注" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1260" y="530" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sale_attr_createdAt" value="创建时间" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1310" y="695" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_sale_id" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_entity" target="sale_attr_id" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_sale_orderNumber" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_entity" target="sale_attr_orderNumber" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_sale_memberId" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_entity" target="sale_attr_memberId" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_sale_totalAmount" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_entity" target="sale_attr_totalAmount" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_sale_discountAmount" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_entity" target="sale_attr_discountAmount" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_sale_actualAmount" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_entity" target="sale_attr_actualAmount" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_sale_usedBalance" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_entity" target="sale_attr_usedBalance" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_sale_earnedPoints" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_entity" target="sale_attr_earnedPoints" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_sale_paymentMethod" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_entity" target="sale_attr_paymentMethod" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_sale_operatorId" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_entity" target="sale_attr_operatorId" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_sale_remark" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_entity" target="sale_attr_remark" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_sale_createdAt" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_entity" target="sale_attr_createdAt" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="si_attr_id" value="&lt;u&gt;id&lt;/u&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontStyle=4" parent="1" vertex="1">
+          <mxGeometry x="2000" y="1150" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="si_attr_saleId" value="销售单ID (外键)" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2140" y="1150" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="si_attr_productId" value="商品ID (外键)" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2280" y="1150" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="si_attr_quantity" value="数量" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2080" y="1440" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="si_attr_unitPrice" value="单价" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2390" y="1190" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="si_attr_totalPrice" value="总价" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2420" y="1270" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="si_attr_discountAmount" value="折扣金额" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2360" y="1390" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="si_attr_actualPrice" value="实付价格" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1990" y="1360" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="si_attr_createdAt" value="创建时间" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1970" y="1250" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_si_id" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_item_entity" target="si_attr_id" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_si_saleId" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_item_entity" target="si_attr_saleId" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_si_productId" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_item_entity" target="si_attr_productId" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_si_quantity" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_item_entity" target="si_attr_quantity" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_si_unitPrice" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_item_entity" target="si_attr_unitPrice" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_si_totalPrice" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_item_entity" target="si_attr_totalPrice" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_si_discountAmount" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_item_entity" target="si_attr_discountAmount" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_si_actualPrice" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_item_entity" target="si_attr_actualPrice" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_si_createdAt" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="sale_item_entity" target="si_attr_createdAt" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="return_attr_id" value="&lt;u&gt;id&lt;/u&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;" parent="1" vertex="1">
+          <mxGeometry x="2600" y="510" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="return_attr_returnNumber" value="退货单号" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2640" y="470" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="return_attr_saleId" value="销售单ID (外键)" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2740" y="430" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="return_attr_totalAmount" value="退货总额" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2930" y="450" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="return_attr_refundAmount" value="退款金额" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="3020" y="510" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="return_attr_refundBalance" value="退回余额" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="3020" y="570" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="return_attr_deductedPoints" value="扣除积分" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="3020" y="630" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="return_attr_refundMethod" value="退款方式" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="3020" y="690" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="return_attr_reason" value="原因" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="3020" y="750" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="return_attr_operatorId" value="操作员ID (外键)" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2900" y="800" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="return_attr_status" value="状态" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2720" y="820" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="return_attr_reviewComment" value="审核意见" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2580" y="805" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="return_attr_reviewerId" value="审核员ID (外键)" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2560" y="655" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="return_attr_reviewedAt" value="审核时间" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2570" y="570" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="return_attr_createdAt" value="创建时间" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2540" y="760" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="return_attr_updatedAt" value="更新时间" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2540" y="710" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_return_id" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_entity" target="return_attr_id" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_return_returnNumber" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_entity" target="return_attr_returnNumber" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_return_saleId" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_entity" target="return_attr_saleId" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_return_totalAmount" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_entity" target="return_attr_totalAmount" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_return_refundAmount" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_entity" target="return_attr_refundAmount" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_return_refundBalance" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_entity" target="return_attr_refundBalance" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_return_deductedPoints" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_entity" target="return_attr_deductedPoints" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_return_refundMethod" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_entity" target="return_attr_refundMethod" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_return_reason" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_entity" target="return_attr_reason" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_return_operatorId" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_entity" target="return_attr_operatorId" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_return_status" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_entity" target="return_attr_status" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_return_reviewComment" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_entity" target="return_attr_reviewComment" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_return_reviewerId" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_entity" target="return_attr_reviewerId" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_return_reviewedAt" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_entity" target="return_attr_reviewedAt" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_return_createdAt" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_entity" target="return_attr_createdAt" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_return_updatedAt" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_entity" target="return_attr_updatedAt" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ri_attr_id" value="&lt;u&gt;id&lt;/u&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontStyle=4" parent="1" vertex="1">
+          <mxGeometry x="2870" y="1490" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ri_attr_returnId" value="退货单ID (外键)" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2680" y="1380" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ri_attr_saleItemId" value="销售明细ID (外键)" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2690" y="1200" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ri_attr_productId" value="商品ID (外键)" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="3010" y="1180" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ri_attr_quantity" value="数量" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="3010" y="1240" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ri_attr_unitPrice" value="单价" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="3010" y="1300" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ri_attr_totalPrice" value="总价" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="3010" y="1360" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ri_attr_discountAmount" value="折扣金额" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="3010" y="1420" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ri_attr_actualPrice" value="实退价格" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="3010" y="1480" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ri_attr_createdAt" value="创建时间" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2890" y="1150" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ri_id" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_item_entity" target="ri_attr_id" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ri_returnId" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_item_entity" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2746.5566596226968" y="1374.1408608989773" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_ri_saleItemId" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_item_entity" target="ri_attr_saleItemId" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ri_productId" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_item_entity" target="ri_attr_productId" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ri_quantity" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_item_entity" target="ri_attr_quantity" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ri_unitPrice" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_item_entity" target="ri_attr_unitPrice" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ri_totalPrice" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_item_entity" target="ri_attr_totalPrice" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ri_discountAmount" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_item_entity" target="ri_attr_discountAmount" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ri_actualPrice" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_item_entity" target="ri_attr_actualPrice" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_ri_createdAt" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="return_item_entity" target="ri_attr_createdAt" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tl_attr_id" value="&lt;u&gt;id&lt;/u&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;" parent="1" vertex="1">
+          <mxGeometry x="1070" y="1940" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="tl_attr_memberId" value="会员ID (外键)" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1080" y="1875" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="tl_attr_type" value="类型" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1110" y="1780" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="tl_attr_amount" value="金额" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1410" y="1760" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="tl_attr_balanceBefore" value="交易前余额" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1410" y="1820" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="tl_attr_balanceAfter" value="交易后余额" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1410" y="1880" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="tl_attr_relatedOrder" value="相关订单号" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1410" y="1940" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="tl_attr_remark" value="备注" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1410" y="2000" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="tl_attr_createdAt" value="创建时间" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1180" y="2010" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_tl_id" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="transaction_log_entity" target="tl_attr_id" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_tl_memberId" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="transaction_log_entity" target="tl_attr_memberId" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_tl_type" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="transaction_log_entity" target="tl_attr_type" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_tl_amount" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="transaction_log_entity" target="tl_attr_amount" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_tl_balanceBefore" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="transaction_log_entity" target="tl_attr_balanceBefore" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_tl_balanceAfter" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="transaction_log_entity" target="tl_attr_balanceAfter" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_tl_relatedOrder" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="transaction_log_entity" target="tl_attr_relatedOrder" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_tl_remark" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="transaction_log_entity" target="tl_attr_remark" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_tl_createdAt" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="transaction_log_entity" target="tl_attr_createdAt" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pl_attr_id" value="&lt;u&gt;id&lt;/u&gt;" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;" parent="1" vertex="1">
+          <mxGeometry x="550" y="1720" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pl_attr_memberId" value="会员ID (外键)" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="490" y="1650" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pl_attr_type" value="类型" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="510" y="1570" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pl_attr_points" value="积分值" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="630" y="1530" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pl_attr_pointsBefore" value="交易前积分" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="850" y="1560" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pl_attr_pointsAfter" value="交易后积分" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="940" y="1620" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pl_attr_relatedOrder" value="相关订单号" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="970" y="1680" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pl_attr_reason" value="原因" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="880" y="1760" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pl_attr_createdAt" value="创建时间" style="shape=ellipse;perimeter=ellipsePerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="720" y="1770" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_pl_id" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="points_log_entity" target="pl_attr_id" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_pl_memberId" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="points_log_entity" target="pl_attr_memberId" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_pl_type" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="points_log_entity" target="pl_attr_type" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_pl_points" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="points_log_entity" target="pl_attr_points" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_pl_pointsBefore" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="points_log_entity" target="pl_attr_pointsBefore" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_pl_pointsAfter" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="points_log_entity" target="pl_attr_pointsAfter" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_pl_relatedOrder" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="points_log_entity" target="pl_attr_relatedOrder" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_pl_reason" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="points_log_entity" target="pl_attr_reason" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_pl_createdAt" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" parent="1" source="points_log_entity" target="pl_attr_createdAt" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_user_member" value="是" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="808.67" y="870" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_user_isa_member" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;html=1;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="user_entity" target="rel_user_member" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_user_isa" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_user_isa_member" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_member_isa_user" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;html=1;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" parent="1" source="rel_user_member" target="member_entity" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1230" y="1210" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="860" y="1090" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_member_isa" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_member_isa_user" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint y="-140" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_member_group" value="属于" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="610" y="1235" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_group_belong" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;html=1;endArrow=none;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="member_group_entity" target="rel_member_group" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="510" y="1230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_group_belong" value="N" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_group_belong" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" width="30" height="30" relative="1" as="geometry">
+            <mxPoint x="10" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_member_belong" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;html=1;endArrow=none;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" parent="1" source="rel_member_group" target="member_entity" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_member_belong" value="N" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_member_belong" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_member_sale" value="下单" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1330" y="810" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_member_places" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;html=1;endArrow=none;endFill=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" parent="1" source="member_entity" target="rel_member_sale" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1360" y="905" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1300" y="1030" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_member_places" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_member_places" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint x="-19" y="-23" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_sale_places" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;html=1;endArrow=none;endFill=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" parent="1" source="rel_member_sale" target="sale_entity" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1530" y="750" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_sale_places" value="N" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_sale_places" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_user_sale" value="处理" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1170" y="600" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_user_processes_s" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;endArrow=none;endFill=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="user_entity" target="rel_user_sale" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_user_processes_s" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_user_processes_s" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_sale_processes_u" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;endArrow=none;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="rel_user_sale" target="sale_entity" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_sale_processes_u" value="N" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_sale_processes_u" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_sale_saleitem" value="包含" style="shape=doubleRhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1510" y="870" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_sale_contains" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;endArrow=none;endFill=0;" parent="1" source="sale_entity" target="rel_sale_saleitem" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_sale_contains" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_sale_contains" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_saleitem_contains" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;endArrow=none;endFill=0;" parent="1" source="rel_sale_saleitem" target="sale_item_entity" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1940" y="1010" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_saleitem_contains" value="N" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_saleitem_contains" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_product_saleitem" value="包含于" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2200" y="1650" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_product_includes_si" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;html=1;endArrow=none;endFill=0;" parent="1" source="product_entity" target="rel_product_saleitem" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_product_includes_si" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_product_includes_si" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_saleitem_includes_p" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;html=1;endArrow=none;endFill=0;" parent="1" source="rel_product_saleitem" target="sale_item_entity" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_saleitem_includes_p" value="N" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_saleitem_includes_p" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_sale_return" value="生成" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2150" y="605" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_sale_generates" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;html=1;endArrow=none;endFill=0;" parent="1" source="sale_entity" target="rel_sale_return" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_sale_generates" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_sale_generates" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_return_generates" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;html=1;endArrow=none;endFill=0;" parent="1" source="rel_sale_return" target="return_entity" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_return_generates" value="N" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_return_generates" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_user_return_rev" value="审核(退货)" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1260" y="310" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_user_reviews" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;endArrow=none;endFill=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="user_entity" target="rel_user_return_rev" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1050" y="335" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_user_reviews" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_user_reviews" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint x="187" y="-24" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_return_reviews" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;endArrow=none;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="rel_user_return_rev" target="return_entity" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2120" y="335" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_return_reviews" value="N" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_return_reviews" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_return_contains_ri" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;endArrow=none;endFill=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="return_entity" target="9cLga7ZukBMHGShWe5eg-7" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2869.41" y="679.9999999999998" as="sourcePoint" />
+            <mxPoint x="2869.41" y="1030" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_return_contains_ri" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_return_contains_ri" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_returnitem_contains_r" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="9cLga7ZukBMHGShWe5eg-7" target="return_item_entity" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2870" y="1060" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="2890" y="1210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_returnitem_contains_r" value="N" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_returnitem_contains_r" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_saleitem_returnitem" value="涉及" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2530" y="1305" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_si_refers" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;html=1;endArrow=none;endFill=0;" parent="1" source="sale_item_entity" target="rel_saleitem_returnitem" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_si_refers" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_si_refers" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_ri_refers" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;html=1;endArrow=none;endFill=0;" parent="1" source="rel_saleitem_returnitem" target="return_item_entity" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_ri_refers" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_ri_refers" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_product_returnitem" value="包含于" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="2700" y="1650" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_product_includes_ri" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;endArrow=none;endFill=0;" parent="1" source="product_entity" target="rel_product_returnitem" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_product_includes_ri" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_product_includes_ri" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_returnitem_includes_p" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;endArrow=none;endFill=0;" parent="1" source="rel_product_returnitem" target="return_item_entity" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_returnitem_includes_p" value="N" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_returnitem_includes_p" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_member_tr_log" value="拥有" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="1530" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_member_has_tl" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;endArrow=none;endFill=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="member_entity" target="rel_member_tr_log" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1300" y="1390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_member_has_tl" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_member_has_tl" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_tl_has_m" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;endArrow=none;endFill=0;" parent="1" source="rel_member_tr_log" target="transaction_log_entity" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1300" y="1730" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_tl_has_m" value="N" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_tl_has_m" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel_member_pt_log" value="拥有" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;fontFamily=SimSun;" parent="1" vertex="1">
+          <mxGeometry x="750" y="1350" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_member_has_pl" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;endArrow=none;endFill=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" parent="1" source="member_entity" target="rel_member_pt_log" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="870" y="1330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label_member_has_pl" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_member_has_pl" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_pl_has_m" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;endArrow=none;endFill=0;" parent="1" source="rel_member_pt_log" target="points_log_entity" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_pl_has_m" value="N" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="edge_pl_has_m" vertex="1" connectable="0">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry">
+            <mxPoint x="19" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9cLga7ZukBMHGShWe5eg-7" value="包含" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="2800" y="1020" width="140" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

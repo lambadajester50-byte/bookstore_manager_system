@@ -1,0 +1,45 @@
+/* 登录页的动画效果 */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { 
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to { 
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 输入框样式 */
+.login-input {
+  height: 46px;
+  border-radius: 6px;
+}
+
+/* 按钮样式 */
+.login-button {
+  height: 46px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+/* 链接样式 */
+.login-links {
+  text-align: center;
+  margin-top: 16px;
+}
+
+/* 校验码按钮样式 */
+.verification-code-button {
+  width: 100%;
+}
+
+/* 协议样式 */
+.agreement-checkbox {
+  margin-bottom: 16px;
+} 
